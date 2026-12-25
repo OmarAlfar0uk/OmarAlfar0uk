@@ -11,7 +11,7 @@ Most weeks look like this: a microservice that needs proper communication over R
 Each row is a real endpoint from the project. Click one to see what is behind it.
 
 <details open>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-university-dark.svg"><img src="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-university-light.svg" alt="University Management: POST /exam/lectures/{lectureId}/quiz/submit" width="95%"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-university-dark.svg"><img src="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-university-light.svg" alt="University Management: POST /exam/lectures/{lectureId}/quiz/submit" width="95%" align="absmiddle"></picture></summary>
 
 A university platform split into 11 microservices behind a YARP gateway, with 10 separate databases. Submitting a quiz publishes an event over RabbitMQ, and the grade and notification services pick it up from there.
 
@@ -26,7 +26,7 @@ POST /api/v1/exam/lectures/{lectureId}/quiz/submit
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-zakirpro-dark.svg"><img src="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-zakirpro-light.svg" alt="ZakirPro: PUT /attempts/{attemptId}/answers/{questionId}" width="95%"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-zakirpro-dark.svg"><img src="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-zakirpro-light.svg" alt="ZakirPro: PUT /attempts/{attemptId}/answers/{questionId}" width="95%" align="absmiddle"></picture></summary>
 
 A school management API. Answers are saved during the exam, and a background service submits the attempt when time runs out. It also has Excel export, full audit logging and five user roles.
 
@@ -41,7 +41,7 @@ PUT /api/v1/students/{studentId}/attempts/{attemptId}/answers/{questionId}
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-autismedu-dark.svg"><img src="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-autismedu-light.svg" alt="AutismEdu: GET /communicationcard/category/{category}" width="95%"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-autismedu-dark.svg"><img src="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-autismedu-light.svg" alt="AutismEdu: GET /communicationcard/category/{category}" width="95%" align="absmiddle"></picture></summary>
 
 A learning platform for children with autism: lessons, communication cards, activity and performance records, text to speech, and a chatbot built on Google Gemini.
 
@@ -56,7 +56,7 @@ GET /api/CommunicationCard/category/{category}
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-elearning-dark.svg"><img src="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-elearning-light.svg" alt="ELearning: POST /students/{studentId}/coins/grant" width="95%"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-elearning-dark.svg"><img src="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-elearning-light.svg" alt="ELearning: POST /students/{studentId}/coins/grant" width="95%" align="absmiddle"></picture></summary>
 
 A full e-learning API: tracks, batches, lectures, assignments, exams, submissions and student evaluation, with coins that reward progress.
 
@@ -71,7 +71,7 @@ POST /api/v1/students/{studentId}/coins/grant
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-nextginx-dark.svg"><img src="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-nextginx-light.svg" alt="NextGinX: PATCH /admin/leads/{id}" width="95%"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-nextginx-dark.svg"><img src="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-nextginx-light.svg" alt="NextGinX: PATCH /admin/leads/{id}" width="95%" align="absmiddle"></picture></summary>
 
 A company site in English and Arabic. Every enquiry is saved as a lead, then assigned, tracked and exported from a small admin workspace.
 
@@ -86,7 +86,7 @@ PATCH /api/admin/leads/{id}
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-baleno-dark.svg"><img src="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-baleno-light.svg" alt="Baleno: GET /site-content" width="95%"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-baleno-dark.svg"><img src="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/api-baleno-light.svg" alt="Baleno: GET /site-content" width="95%" align="absmiddle"></picture></summary>
 
 A restaurant menu that opens like a stage curtain, with a floating cart and an admin dashboard for publishing changes.
 
