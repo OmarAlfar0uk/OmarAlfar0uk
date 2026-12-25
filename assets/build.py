@@ -1,117 +1,139 @@
-"""Builds the profile README images. Edit the text below, then run: python assets/build.py"""
-from pathlib import Path
+"""Builds README.md and its images. Edit PROJECTS below, then run: python assets/build.py"""
 from html import escape
+from pathlib import Path
 
-OUT = Path(__file__).parent
+ASSETS = Path(__file__).parent
+RAW = "https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets"
+GH = "https://github.com/OmarAlfar0uk"
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace"
 
-# ink, muted text, lines, node fill, request (purple), event (orange)
 THEMES = {
-    "light": dict(ink="#1f2328", mute="#59636e", line="#d1d9e0", fill="#f6f8fa", req="#512bd4", ev="#d4500a"),
-    "dark": dict(ink="#f0f6fc", mute="#9198a1", line="#3d444d", fill="#151b23", req="#a78bfa", ev="#ff8a3d"),
+    "light": dict(ink="#1f2328", mute="#59636e", badge="#ffffff", GET="#1668c7", POST="#1a7f4b", PUT="#b35900", PATCH="#0f766e"),
+    "dark": dict(ink="#f0f6fc", mute="#a5adb8", badge="#0d1117", GET="#61affe", POST="#49cc90", PUT="#fca130", PATCH="#50e3c2"),
 }
+
+# slug, name, method, short path, full path, repo, endpoint file, description, stack
+PROJECTS = [
+    ("university", "University Management", "POST", "/exam/lectures/{lectureId}/quiz/submit", "/api/v1/exam/lectures/{lectureId}/quiz/submit",
+     "UniversityManagementSystemMicroservice", "ExamService/Features/Quiz/Endpoints.cs",
+     "A university platform split into 11 microservices behind a YARP gateway, with 10 separate databases. Submitting a quiz publishes an event over RabbitMQ, and the grade and notification services pick it up from there.",
+     ".NET 8, YARP, RabbitMQ, MassTransit, SQL Server"),
+    ("zakirpro", "ZakirPro", "PUT", "/attempts/{attemptId}/answers/{questionId}", "/api/v1/students/{studentId}/attempts/{attemptId}/answers/{questionId}",
+     "ZakirPro", "ZakirPro/Features/Students/Exams/SaveAnswer/Endpoint.cs",
+     "A school management API. Answers are saved during the exam, and a background service submits the attempt when time runs out. It also has Excel export, full audit logging and five user roles.",
+     ".NET 10, Minimal APIs, EF Core, PostgreSQL, ClosedXML"),
+    ("autismedu", "AutismEdu", "GET", "/communicationcard/category/{category}", "/api/CommunicationCard/category/{category}",
+     "AutismEdu.API", "AutismEdu.API/Features/CommunicationCard/CommunicationCardController.cs",
+     "A learning platform for children with autism: lessons, communication cards, activity and performance records, text to speech, and a chatbot built on Google Gemini.",
+     ".NET 8, MediatR, EF Core, SQL Server, Google Gemini"),
+    ("elearning", "ELearning", "POST", "/students/{studentId}/coins/grant", "/api/v1/students/{studentId}/coins/grant",
+     "ELearning_Project", "ELearningProject/Features/Coins/Endpoints.cs",
+     "A full e-learning API: tracks, batches, lectures, assignments, exams, submissions and student evaluation, with coins that reward progress.",
+     ".NET 8, Minimal APIs, MediatR, EF Core, SQL Server"),
+    ("nextginx", "NextGinX", "PATCH", "/admin/leads/{id}", "/api/admin/leads/{id}",
+     "NextGinX", "src/app/api/admin/leads/%5Bid%5D/route.ts",
+     "A company site in English and Arabic. Every enquiry is saved as a lead, then assigned, tracked and exported from a small admin workspace.",
+     "Next.js, TypeScript, Prisma, PostgreSQL"),
+    ("baleno", "Baleno", "GET", "/site-content", "/api/site-content",
+     "baleno-cinematic-menu-main", "api/site-content.js",
+     "A restaurant menu that opens like a stage curtain, with a floating cart and an admin dashboard for publishing changes.",
+     "React, TypeScript, Vite, Tailwind, Framer Motion"),
+]
+
+
+def svg(w, h, label, body):
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{escape(label)}">\n{body}\n</svg>\n'
 
 
 def header(c):
-    def node(x, y, w, label):
-        return (f'<rect x="{x}" y="{y-19}" width="{w}" height="38" rx="8" fill="{c["fill"]}" stroke="{c["line"]}" stroke-width="1.5"/>'
-                f'<text x="{x+w/2}" y="{y+5}" text-anchor="middle" font-family="{MONO}" font-size="15" fill="{c["ink"]}">{label}</text>')
+    pill = lambda x, w, s, col: (f'<rect x="{x}" y="19" width="{w}" height="24" rx="12" fill="{col}"/>'
+                                 f'<text x="{x+w/2}" y="36" text-anchor="middle" font-size="14" font-weight="700" fill="{c["badge"]}">{s}</text>')
+    return svg(640, 112, "Omar Alfarouk, backend .NET developer", f'''<g font-family="{SANS}">
+<text x="0" y="56" font-size="50" font-weight="700" letter-spacing="-1.3" fill="{c["ink"]}">Omar Alfarouk</text>
+{pill(362, 54, ".NET", c["mute"])}{pill(422, 42, "C#", c["POST"])}
+<text x="1" y="92" font-size="21" fill="{c["mute"]}">Backend .NET developer in Giza, Egypt</text></g>''')
 
-    def curve(x1, y1, x2, y2):
-        m = (x1 + x2) / 2
-        return f"M{x1} {y1}C{m} {y1} {m} {y2} {x2} {y2}"
 
-    # Real flow from UniversityManagementSystemMicroservice: ExamService publishes
-    # IQuizCompleted, GradeService and NotificationService consume it.
-    ys = {"auth": 62, "exam": 136, "academic": 210}
-    entry = "M352 136H384"
-    to = {k: curve(480, 136, 514, y) for k, y in ys.items()}
-    publish = {k: f"M606 {y}H640" for k, y in ys.items()}
-    out = {k: curve(668, 136, 716, y) for k, y in (("grade", 99), ("notification", 173))}
+def button(c, label, w, icon):
+    g = c["POST"]
+    return svg(w, 40, label, f'''<rect x="1" y="1" width="{w-2}" height="38" rx="5" fill="none" stroke="{g}" stroke-width="2"/>
+<text x="16" y="26" font-family="{SANS}" font-size="16" font-weight="700" fill="{g}">{label}</text>
+<g transform="translate({w-34} 11)" fill="none" stroke="{g}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">{icon}</g>''')
 
-    base = "".join(f'<path d="{d}"/>' for d in [entry, *to.values(), *publish.values(), *out.values()])
-    pulses = ""
-    for i, k in enumerate(("exam", "auth", "academic")):
-        delay = f"animation-delay:{i*2.4:.1f}s"
-        still = " still" if k == "exam" else ""
-        pulses += f'<path class="p a{still}" style="{delay}" d="{entry}" pathLength="100" stroke="{c["req"]}"/>'
-        pulses += f'<path class="p b{still}" style="{delay}" d="{to[k]}" pathLength="100" stroke="{c["req"]}"/>'
-    pulses += f'<path class="p c still" d="{publish["exam"]}" pathLength="100" stroke="{c["ev"]}"/>'
-    pulses += "".join(f'<path class="p d still" d="{d}" pathLength="100" stroke="{c["ev"]}"/>' for d in out.values())
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 272" width="880" height="272" role="img" aria-label="Omar Alfarouk, backend .NET developer">
-<style>
-.p{{fill:none;stroke-width:4;stroke-dasharray:34 300;stroke-dashoffset:36;animation:7.2s linear infinite both}}
-.a{{animation-name:a}}.b{{animation-name:b}}.c{{animation-name:c}}.d{{animation-name:d}}
-@keyframes a{{0%{{stroke-dashoffset:36}}9%,100%{{stroke-dashoffset:-102}}}}
-@keyframes b{{0%,8%{{stroke-dashoffset:36}}20%,100%{{stroke-dashoffset:-102}}}}
-@keyframes c{{0%,24%{{stroke-dashoffset:36}}34%,100%{{stroke-dashoffset:-102}}}}
-@keyframes d{{0%,37%{{stroke-dashoffset:36}}50%,100%{{stroke-dashoffset:-102}}}}
-@media (prefers-reduced-motion:reduce){{.p{{animation:none}}.still{{stroke-width:2.5;stroke-dasharray:none}}}}
-</style>
-<g font-family="{SANS}">
-<text x="0" y="112" font-size="60" font-weight="700" letter-spacing="-1.8" fill="{c["ink"]}">Omar</text>
-<text x="0" y="172" font-size="60" font-weight="700" letter-spacing="-1.8" fill="{c["ink"]}">Alfarouk</text>
-<text x="2" y="212" font-size="21" fill="{c["mute"]}">Backend .NET developer</text>
-</g>
-<g fill="none" stroke="{c["line"]}" stroke-width="1.5">{base}</g>
-{pulses}
-<circle cx="346" cy="136" r="5" fill="{c["req"]}"/>
-{node(384, 136, 96, "gateway")}
-{"".join(node(514, y, 92, k) for k, y in ys.items())}
-<rect x="640" y="36" width="28" height="200" rx="14" fill="{c["fill"]}" stroke="{c["ev"]}" stroke-width="1.5"/>
-<text transform="translate(659 136) rotate(-90)" text-anchor="middle" font-family="{MONO}" font-size="15" fill="{c["ink"]}">RabbitMQ</text>
-{node(716, 99, 136, "grade")}
-{node(716, 173, 136, "notification")}
-<g font-family="{SANS}" font-size="15" fill="{c["mute"]}">
-<path d="M384 257h20" stroke="{c["req"]}" stroke-width="4"/><text x="412" y="262">request</text>
-<path d="M528 257h20" stroke="{c["ev"]}" stroke-width="4"/><text x="556" y="262">quiz completed event</text>
-</g>
-</svg>
+def row(c, name, method, path):
+    k = c[method]
+    return svg(640, 64, f"{method} {path}: {name}", f'''<rect x="1" y="3" width="638" height="58" rx="6" fill="{k}" fill-opacity=".1" stroke="{k}" stroke-width="1.5"/>
+<rect x="8" y="10" width="80" height="44" rx="4" fill="{k}"/>
+<text x="48" y="38" text-anchor="middle" font-family="{SANS}" font-size="17" font-weight="700" fill="{c["badge"]}">{method}</text>
+<text x="104" y="28" font-family="{SANS}" font-size="19" font-weight="700" fill="{c["ink"]}">{escape(name)}</text>
+<text x="104" y="49" font-family="{MONO}" font-size="15.5" fill="{c["mute"]}">{escape(path)}</text>''')
+
+
+def picture(name, alt, width):
+    return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{RAW}/{name}-dark.svg">'
+            f'<img src="{RAW}/{name}-light.svg" alt="{escape(alt)}" width="{width}"></picture>')
+
+
+def details(i, p):
+    slug, name, method, short, full, repo, file, text, stack = p
+    return f'''<details{" open" if i == 0 else ""}>
+<summary>{picture("api-" + slug, f"{name}: {method} {short}", "95%")}</summary>
+
+{text}
+
+```http
+{method} {full}
+```
+
+**Built with** {stack}
+
+**[Open the repo]({GH}/{repo})** &nbsp;·&nbsp; [Read this endpoint]({GH}/{repo}/blob/HEAD/{file})
+
+</details>
 '''
 
 
-def glyphs(c):
-    s = f'fill="none" stroke="{c["mute"]}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
-    r, e = c["req"], c["ev"]
-    dots = "".join(f'<path d="M24 24L{x} {y}"/><circle cx="{x}" cy="{y}" r="3.5" fill="{c["fill"]}"/>'
-                   for x, y in ((24, 5), (40.5, 14.5), (40.5, 33.5), (24, 43), (7.5, 33.5), (7.5, 14.5)))
-    return {
-        "university": f'<g {s}>{dots}<circle cx="24" cy="24" r="6" fill="{r}" stroke="none"/></g>',
-        "zakirpro": f'<g {s}><circle cx="24" cy="26" r="18"/><path d="M19 3h10M24 3v5"/><path d="M24 15v11l7 5" stroke="{r}" stroke-width="3"/></g>',
-        "autismedu": f'<g {s}><rect x="4" y="10" width="24" height="30" rx="4"/><rect x="18" y="6" width="26" height="32" rx="4" fill="{c["fill"]}"/><path d="M25 24c2 5 10 5 12 0" stroke="{r}" stroke-width="3"/><path d="M27 16v1M35 16v1" stroke="{r}" stroke-width="3"/></g>',
-        "elearning": f'<g {s}><path d="M5 40V29h12V20h12V11h14v29z"/><circle cx="36" cy="25" r="4.5" fill="{e}" stroke="none"/></g>',
-        "nextginx": f'<g {s}><rect x="3" y="7" width="42" height="34" rx="4"/><path d="M3 16h42M24 16v25"/><path d="M9 24h9M9 31h6" stroke="{r}" stroke-width="3"/><path d="M39 24h-9M39 31h-6" stroke="{e}" stroke-width="3"/></g>',
-        "baleno": f'<g {s}><path d="M3 6h42"/><path d="M6 6c0 16-1 26-2 36h9c4-10 6-22 6-36M42 6c0 16 1 26 2 36h-9c-4-10-6-22-6-36"/><path d="M21 34h6" stroke="{e}" stroke-width="3"/></g>',
-    }
+ENVELOPE = '<rect x="0" y="2" width="18" height="14" rx="2"/><path d="M1 4l8 6 8-6"/>'
+ARROW = '<path d="M4 14L15 3M7 3h8v8"/>'
 
+for theme, c in THEMES.items():
+    images = {"api-header": header(c), "api-email": button(c, "Email me", 134, ENVELOPE), "api-linkedin": button(c, "LinkedIn", 118, ARROW)}
+    images.update({"api-" + p[0]: row(c, p[1], p[2], p[3]) for p in PROJECTS})
+    for name, content in images.items():
+        (ASSETS / f"{name}-{theme}.svg").write_text(content, encoding="utf-8", newline="\n")
 
-# slug: (title, description lines, tech line)
-CARDS = {
-    "university": ("University Management", ["11 microservices behind a YARP gateway,", "talking over RabbitMQ, with 10 separate", "databases."], ".NET 8, MassTransit, SQL Server"),
-    "zakirpro": ("ZakirPro", ["School management API. Submits exams", "automatically when time runs out, exports", "to Excel and keeps a full audit log."], ".NET 10, EF Core, PostgreSQL"),
-    "autismedu": ("AutismEdu", ["Learning platform for children with autism:", "lessons, communication cards, text to", "speech and an AI chatbot."], "ASP.NET Core, Google Gemini"),
-    "elearning": ("ELearning", ["Tracks, batches, lectures, assignments", "and exams, with a coin system that", "rewards student progress."], "ASP.NET Core, EF Core"),
-    "nextginx": ("NextGinX", ["Company site in English and Arabic. Every", "enquiry becomes a lead in a small admin", "workspace for the sales team."], "Next.js, TypeScript, PostgreSQL"),
-    "baleno": ("Baleno", ["Restaurant menu that opens like a stage", "curtain, with a floating cart and an", "admin dashboard."], "React, TypeScript, Framer Motion"),
-}
+README = f'''{picture("api-header", "Omar Alfarouk, backend .NET developer in Giza, Egypt", "100%")}
 
+I build backend systems with ASP.NET Core, clean architecture and event-driven design, and I take them all the way to production: VPS, Nginx, SSL, CI/CD.
 
-def card(slug, c):
-    title, lines, tech = CARDS[slug]
-    body = "".join(f'<text x="22" y="{76+i*23}" font-size="16" fill="{c["mute"]}">{escape(l)}</text>' for i, l in enumerate(lines))
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 186" width="400" height="186" role="img" aria-label="{escape(title)}">
-<rect x="1" y="1" width="398" height="178" rx="10" fill="{c["fill"]}" stroke="{c["line"]}" stroke-width="1.5"/>
-<g font-family="{SANS}"><text x="22" y="43" font-size="22" font-weight="600" fill="{c["ink"]}">{escape(title)}</text>
-{body}
-<text x="22" y="158" font-size="15" font-weight="600" fill="{c["req"]}">{escape(tech)}</text></g>
-<g transform="translate(334 16) scale(.9)">{glyphs(c)[slug]}</g>
-</svg>
+Most weeks look like this: a microservice that needs proper communication over RabbitMQ, an auth system that needs refresh tokens and role-based access, a Clean Architecture solution where someone put business logic in the controller. That is the work. I find it satisfying.
+
+<a href="mailto:omaralfarouk646@gmail.com">{picture("api-email", "Email me", 134)}</a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/omar-alfarouk-252471251/">{picture("api-linkedin", "LinkedIn", 118)}</a>
+
+## Projects
+
+Each row is a real endpoint from the project. Click one to see what is behind it.
+
+{"".join(details(i, p) + chr(10) for i, p in enumerate(PROJECTS))}
+## Schemas
+
+```json
+{{
+  "backend":   ["ASP.NET Core 8 and 10", "Minimal APIs", "SignalR", "MediatR"],
+  "patterns":  ["Clean Architecture", "Vertical Slices", "CQRS"],
+  "data":      ["SQL Server", "PostgreSQL", "EF Core", "Dapper"],
+  "messaging": ["RabbitMQ", "MassTransit"],
+  "auth":      ["ASP.NET Core Identity", "JWT", "refresh tokens", "RBAC"],
+  "devops":    ["Docker", "Nginx", "GitHub Actions", "Azure DevOps", "Ubuntu"],
+  "ai":        ["Google Gemini"]
+}}
+```
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/output/github-snake-dark.svg">
+  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/output/github-snake.svg" width="100%">
+</picture>
 '''
-
-
-for theme, colors in THEMES.items():
-    (OUT / f"header-{theme}.svg").write_text(header(colors), encoding="utf-8", newline="\n")
-    for slug in CARDS:
-        (OUT / f"{slug}-{theme}.svg").write_text(card(slug, colors), encoding="utf-8", newline="\n")
+(ASSETS.parent / "README.md").write_text(README, encoding="utf-8", newline="\n")
