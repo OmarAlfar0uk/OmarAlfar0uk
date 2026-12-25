@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 186" width="400" height="186" role="img" aria-label="ZakirPro">
-<rect x="1" y="1" width="398" height="178" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/>
-<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"><text x="22" y="43" font-size="22" font-weight="600" fill="#f0f6fc">ZakirPro</text>
-<text x="22" y="76" font-size="16" fill="#9198a1">School management API. Submits exams</text><text x="22" y="99" font-size="16" fill="#9198a1">automatically when time runs out, exports</text><text x="22" y="122" font-size="16" fill="#9198a1">to Excel and keeps a full audit log.</text>
-<text x="22" y="158" font-size="15" font-weight="600" fill="#a78bfa">.NET 10, EF Core, PostgreSQL</text></g>
-<g transform="translate(334 16) scale(.9)"><g fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="26" r="18"/><path d="M19 3h10M24 3v5"/><path d="M24 15v11l7 5" stroke="#a78bfa" stroke-width="3"/></g></g>
-</svg>

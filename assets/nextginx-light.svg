@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 186" width="400" height="186" role="img" aria-label="NextGinX">
-<rect x="1" y="1" width="398" height="178" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
-<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"><text x="22" y="43" font-size="22" font-weight="600" fill="#1f2328">NextGinX</text>
-<text x="22" y="76" font-size="16" fill="#59636e">Company site in English and Arabic. Every</text><text x="22" y="99" font-size="16" fill="#59636e">enquiry becomes a lead in a small admin</text><text x="22" y="122" font-size="16" fill="#59636e">workspace for the sales team.</text>
-<text x="22" y="158" font-size="15" font-weight="600" fill="#512bd4">Next.js, TypeScript, PostgreSQL</text></g>
-<g transform="translate(334 16) scale(.9)"><g fill="none" stroke="#59636e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="42" height="34" rx="4"/><path d="M3 16h42M24 16v25"/><path d="M9 24h9M9 31h6" stroke="#512bd4" stroke-width="3"/><path d="M39 24h-9M39 31h-6" stroke="#d4500a" stroke-width="3"/></g></g>
-</svg>
