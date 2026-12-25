@@ -1,6 +1,6 @@
 # Omar Alfarouk
 
-Backend .NET developer based in Giza, Egypt.
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/intro-dark.svg"><img src="https://raw.githubusercontent.com/OmarAlfar0uk/OmarAlfar0uk/main/assets/intro-light.svg" alt="Backend .NET developer based in Giza, Egypt" width="320"></picture>
 
 I build backend systems with ASP.NET Core, clean architecture and event-driven design, and I take them all the way to production: VPS, Nginx, SSL, CI/CD.
 
