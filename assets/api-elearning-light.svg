@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 64" width="640" height="64" role="img" aria-label="POST /students/{studentId}/coins/grant: ELearning">
-<rect x="1" y="3" width="638" height="58" rx="6" fill="#1a7f4b" fill-opacity=".1" stroke="#1a7f4b" stroke-width="1.5"/>
-<rect x="8" y="10" width="80" height="44" rx="4" fill="#1a7f4b"/>
-<text x="48" y="38" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">POST</text>
-<text x="104" y="28" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f2328">ELearning</text>
-<text x="104" y="49" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="15.5" fill="#59636e">/students/{studentId}/coins/grant</text>
-</svg>
