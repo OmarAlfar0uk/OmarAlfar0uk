@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 272" width="880" height="272" role="img" aria-label="Omar Alfarouk, backend .NET developer">
+<style>
+.p{fill:none;stroke-width:4;stroke-dasharray:34 300;stroke-dashoffset:36;animation:7.2s linear infinite both}
+.a{animation-name:a}.b{animation-name:b}.c{animation-name:c}.d{animation-name:d}
+@keyframes a{0%{stroke-dashoffset:36}9%,100%{stroke-dashoffset:-102}}
+@keyframes b{0%,8%{stroke-dashoffset:36}20%,100%{stroke-dashoffset:-102}}
+@keyframes c{0%,24%{stroke-dashoffset:36}34%,100%{stroke-dashoffset:-102}}
+@keyframes d{0%,37%{stroke-dashoffset:36}50%,100%{stroke-dashoffset:-102}}
+@media (prefers-reduced-motion:reduce){.p{animation:none}.still{stroke-width:2.5;stroke-dasharray:none}}
+</style>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<text x="0" y="112" font-size="60" font-weight="700" letter-spacing="-1.8" fill="#f0f6fc">Omar</text>
+<text x="0" y="172" font-size="60" font-weight="700" letter-spacing="-1.8" fill="#f0f6fc">Alfarouk</text>
+<text x="2" y="212" font-size="21" fill="#9198a1">Backend .NET developer</text>
+</g>
+<g fill="none" stroke="#3d444d" stroke-width="1.5"><path d="M352 136H384"/><path d="M480 136C497.0 136 497.0 62 514 62"/><path d="M480 136C497.0 136 497.0 136 514 136"/><path d="M480 136C497.0 136 497.0 210 514 210"/><path d="M606 62H640"/><path d="M606 136H640"/><path d="M606 210H640"/><path d="M668 136C692.0 136 692.0 99 716 99"/><path d="M668 136C692.0 136 692.0 173 716 173"/></g>
+<path class="p a still" style="animation-delay:0.0s" d="M352 136H384" pathLength="100" stroke="#a78bfa"/><path class="p b still" style="animation-delay:0.0s" d="M480 136C497.0 136 497.0 136 514 136" pathLength="100" stroke="#a78bfa"/><path class="p a" style="animation-delay:2.4s" d="M352 136H384" pathLength="100" stroke="#a78bfa"/><path class="p b" style="animation-delay:2.4s" d="M480 136C497.0 136 497.0 62 514 62" pathLength="100" stroke="#a78bfa"/><path class="p a" style="animation-delay:4.8s" d="M352 136H384" pathLength="100" stroke="#a78bfa"/><path class="p b" style="animation-delay:4.8s" d="M480 136C497.0 136 497.0 210 514 210" pathLength="100" stroke="#a78bfa"/><path class="p c still" d="M606 136H640" pathLength="100" stroke="#ff8a3d"/><path class="p d still" d="M668 136C692.0 136 692.0 99 716 99" pathLength="100" stroke="#ff8a3d"/><path class="p d still" d="M668 136C692.0 136 692.0 173 716 173" pathLength="100" stroke="#ff8a3d"/>
+<circle cx="346" cy="136" r="5" fill="#a78bfa"/>
+<rect x="384" y="117" width="96" height="38" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/><text x="432.0" y="141" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#f0f6fc">gateway</text>
+<rect x="514" y="43" width="92" height="38" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/><text x="560.0" y="67" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#f0f6fc">auth</text><rect x="514" y="117" width="92" height="38" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/><text x="560.0" y="141" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#f0f6fc">exam</text><rect x="514" y="191" width="92" height="38" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/><text x="560.0" y="215" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#f0f6fc">academic</text>
+<rect x="640" y="36" width="28" height="200" rx="14" fill="#151b23" stroke="#ff8a3d" stroke-width="1.5"/>
+<text transform="translate(659 136) rotate(-90)" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#f0f6fc">RabbitMQ</text>
+<rect x="716" y="80" width="136" height="38" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/><text x="784.0" y="104" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#f0f6fc">grade</text>
+<rect x="716" y="154" width="136" height="38" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/><text x="784.0" y="178" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#f0f6fc">notification</text>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" fill="#9198a1">
+<path d="M384 257h20" stroke="#a78bfa" stroke-width="4"/><text x="412" y="262">request</text>
+<path d="M528 257h20" stroke="#ff8a3d" stroke-width="4"/><text x="556" y="262">quiz completed event</text>
+</g>
+</svg>

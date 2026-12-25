@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 186" width="400" height="186" role="img" aria-label="Baleno">
+<rect x="1" y="1" width="398" height="178" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"><text x="22" y="43" font-size="22" font-weight="600" fill="#1f2328">Baleno</text>
+<text x="22" y="76" font-size="16" fill="#59636e">Restaurant menu that opens like a stage</text><text x="22" y="99" font-size="16" fill="#59636e">curtain, with a floating cart and an</text><text x="22" y="122" font-size="16" fill="#59636e">admin dashboard.</text>
+<text x="22" y="158" font-size="15" font-weight="600" fill="#512bd4">React, TypeScript, Framer Motion</text></g>
+<g transform="translate(334 16) scale(.9)"><g fill="none" stroke="#59636e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h42"/><path d="M6 6c0 16-1 26-2 36h9c4-10 6-22 6-36M42 6c0 16 1 26 2 36h-9c-4-10-6-22-6-36"/><path d="M21 34h6" stroke="#d4500a" stroke-width="3"/></g></g>
+</svg>
