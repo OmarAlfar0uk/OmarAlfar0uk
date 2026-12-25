@@ -71,15 +71,15 @@ def row(c, name, method, path):
 <text x="104" y="49" font-family="{MONO}" font-size="15.5" fill="{c["mute"]}">{escape(path)}</text>''')
 
 
-def picture(name, alt, width):
+def picture(name, alt, width, attrs=""):
     return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{RAW}/{name}-dark.svg">'
-            f'<img src="{RAW}/{name}-light.svg" alt="{escape(alt)}" width="{width}"></picture>')
+            f'<img src="{RAW}/{name}-light.svg" alt="{escape(alt)}" width="{width}"{attrs}></picture>')
 
 
 def details(i, p):
     slug, name, method, short, full, repo, file, text, stack = p
     return f'''<details{" open" if i == 0 else ""}>
-<summary>{picture("api-" + slug, f"{name}: {method} {short}", "95%")}</summary>
+<summary>{picture("api-" + slug, f"{name}: {method} {short}", "95%", ' align="absmiddle"')}</summary>
 
 {text}
 
