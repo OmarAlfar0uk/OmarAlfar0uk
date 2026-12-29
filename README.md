@@ -54,8 +54,6 @@ Backend .NET developer · Giza, Egypt
 <img src="assets/icons/azuredevops.svg" alt="Azure DevOps" title="Azure DevOps" width="28" height="28">
 </p>
 
-<sub>EF Core · Dapper · MediatR · FluentValidation · YARP · systemd</sub>
-
 <br>
 
 <table>
