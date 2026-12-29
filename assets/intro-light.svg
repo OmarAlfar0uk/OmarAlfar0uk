@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 28" width="320" height="28" role="img" aria-label="Backend .NET developer. ASP.NET Core and microservices. Based in Giza, Egypt">
+<style>text{font:400 18px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#59636e;opacity:0;animation:fade 12s ease-in-out infinite both}text:first-of-type{opacity:1}@keyframes fade{0%{opacity:0}7%,26%{opacity:1}33%,100%{opacity:0}}</style>
+<text x="0" y="20" style="animation-delay:-0.9s">Backend .NET developer</text><text x="0" y="20" style="animation-delay:3.1s">ASP.NET Core and microservices</text><text x="0" y="20" style="animation-delay:7.1s">Based in Giza, Egypt</text>
+</svg>
