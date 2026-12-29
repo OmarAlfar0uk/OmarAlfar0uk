@@ -1,19 +1,46 @@
+<div align="center">
+
 # Omar Alfarouk
 
-Backend .NET developer based in Giza, Egypt.<br>
-I build systems with ASP.NET Core and take them all the way to production.
+Backend .NET developer · Giza, Egypt
 
 [Email](mailto:omaralfarouk646@gmail.com) · [LinkedIn](https://www.linkedin.com/in/omar-alfarouk-252471251/)
 
-### Projects
+<br>
 
-- [University Management](https://github.com/OmarAlfar0uk/UniversityManagementSystemMicroservice): university platform with 11 microservices
-- [ZakirPro](https://github.com/OmarAlfar0uk/ZakirPro): school management API
-- [AutismEdu](https://github.com/OmarAlfar0uk/AutismEdu.API): learning platform for children with autism
-- [ELearning](https://github.com/OmarAlfar0uk/ELearning_Project): courses, assignments and exams API
-- [NextGinX](https://github.com/OmarAlfar0uk/NextGinX): company website in English and Arabic
-- [Baleno](https://github.com/OmarAlfar0uk/baleno-cinematic-menu-main): restaurant menu website
+<p>
+<img src="assets/icons/csharp.svg" alt="C#" title="C#" width="28" height="28">
+&nbsp;&nbsp;
+<img src="assets/icons/dotnet.svg" alt=".NET" title=".NET" width="28" height="28">
+&nbsp;&nbsp;
+<img src="assets/icons/sqlserver.svg" alt="SQL Server" title="SQL Server" width="28" height="28">
+&nbsp;&nbsp;
+<img src="assets/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="28" height="28">
+&nbsp;&nbsp;
+<img src="assets/icons/rabbitmq.svg" alt="RabbitMQ" title="RabbitMQ" width="28" height="28">
+&nbsp;&nbsp;
+<img src="assets/icons/docker.svg" alt="Docker" title="Docker" width="28" height="28">
+&nbsp;&nbsp;
+<img src="assets/icons/nginx.svg" alt="Nginx" title="Nginx" width="28" height="28">
+&nbsp;&nbsp;
+<img src="assets/icons/githubactions.svg" alt="GitHub Actions" title="GitHub Actions" width="28" height="28">
+</p>
 
-### Tools
+<br>
 
-C#, ASP.NET Core, EF Core, SQL Server, PostgreSQL, RabbitMQ, Docker, Nginx, GitHub Actions
+<table>
+<tr>
+<td align="center" width="400"><a href="https://github.com/OmarAlfar0uk/UniversityManagementSystemMicroservice"><b>University Management</b></a><br>University platform with 11 microservices</td>
+<td align="center" width="400"><a href="https://github.com/OmarAlfar0uk/ZakirPro"><b>ZakirPro</b></a><br>School management API</td>
+</tr>
+<tr>
+<td align="center" width="400"><a href="https://github.com/OmarAlfar0uk/AutismEdu.API"><b>AutismEdu</b></a><br>Learning platform for children with autism</td>
+<td align="center" width="400"><a href="https://github.com/OmarAlfar0uk/ELearning_Project"><b>ELearning</b></a><br>Courses, assignments and exams API</td>
+</tr>
+<tr>
+<td align="center" width="400"><a href="https://github.com/OmarAlfar0uk/NextGinX"><b>NextGinX</b></a><br>Company website in English and Arabic</td>
+<td align="center" width="400"><a href="https://github.com/OmarAlfar0uk/baleno-cinematic-menu-main"><b>Baleno</b></a><br>Restaurant menu website</td>
+</tr>
+</table>
+
+</div>
