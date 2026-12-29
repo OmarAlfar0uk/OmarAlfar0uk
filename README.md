@@ -54,20 +54,24 @@ Backend .NET developer · Giza, Egypt
 <img src="assets/icons/azuredevops.svg" alt="Azure DevOps" title="Azure DevOps" width="28" height="28">
 </p>
 
+### Experience
+
+**Elevate Tech** · Backend .NET Intern · 2025 – 2026<br>Four ASP.NET Core services with RabbitMQ and Redis
+
 <br>
 
 <table>
 <tr>
+<td align="center" width="400"><a href="https://jostwatches.com"><b>JOST Watches</b></a><br>Backend for a live luxury watch store</td>
 <td align="center" width="400"><a href="https://github.com/OmarAlfar0uk/UniversityManagementSystemMicroservice"><b>University Management</b></a><br>University platform with 11 microservices</td>
+</tr>
+<tr>
 <td align="center" width="400"><a href="https://github.com/OmarAlfar0uk/ZakirPro"><b>ZakirPro</b></a><br>School management API</td>
-</tr>
-<tr>
 <td align="center" width="400"><a href="https://github.com/OmarAlfar0uk/AutismEdu.API"><b>AutismEdu</b></a><br>Learning platform for children with autism</td>
-<td align="center" width="400"><a href="https://github.com/OmarAlfar0uk/ELearning_Project"><b>ELearning</b></a><br>Courses, assignments and exams API</td>
 </tr>
 <tr>
+<td align="center" width="400"><a href="https://github.com/OmarAlfar0uk/ELearning_Project"><b>ELearning</b></a><br>Courses, assignments and exams API</td>
 <td align="center" width="400"><a href="https://github.com/OmarAlfar0uk/NextGinX"><b>NextGinX</b></a><br>Company website in English and Arabic</td>
-<td align="center" width="400"><a href="https://github.com/OmarAlfar0uk/baleno-cinematic-menu-main"><b>Baleno</b></a><br>Restaurant menu website</td>
 </tr>
 </table>
 
